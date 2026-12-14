@@ -5,7 +5,7 @@ A local Streamlit application for document-grounded medical knowledge retrieval 
 ## Setup (Conda)
 
 ```bash
-conda env create -f "E:\INTTRVU\downloaded from LLMs\AI_Driven_Healthcare_RAG_Streamlit_Project\environment.yml"
+conda env create -f "\PROJECT_PATH\environment.yml"
 conda activate healthcare_rag
 ```
 
